@@ -1,0 +1,24 @@
+# Data Quality Summary – Bluestock Mutual Fund Analytics
+
+## 1. Dataset Overview
+Successfully loaded and inspected all 10 original CSV datasets using Python Pandas.
+
+## 2. Data Inspection
+For each dataset, checked:
+- Number of rows and columns using shape.
+- Column data types using dtypes.
+- First five records using head().
+
+## 3. Initial Observations
+- The monthly SIP inflows dataset contains missing values (NaN) in the yoy_growth_pct column in the first five displayed records.
+- Date-related columns are currently stored as string data types.
+- Numeric columns were identified with appropriate numeric data types in the displayed inspection.
+
+## 4. AMFI Code Validation
+- Total unique AMFI codes in fund_master: 40.
+- Total unique AMFI codes in nav_history: 40.
+- Missing AMFI codes: 0.
+- All 40 fund master AMFI codes have matching records in NAV history.
+
+## 5. Conclusion
+The initial data ingestion and inspection were completed successfully. All 10 original datasets were loaded, and AMFI code validation passed with no missing scheme codes. Further data cleaning and validation can be performed during the next stages of the project.
